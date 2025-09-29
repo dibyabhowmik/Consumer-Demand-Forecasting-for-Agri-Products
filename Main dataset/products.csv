@@ -1,0 +1,6 @@
+Product_ID,Category,Product_Name,Brand,Shelf_Life_Days
+P101,Dairy,Milk Pack,AgriFresh,10
+P202,Cereals,Wheat Flour,FarmPure,180
+P303,Processed_Food,Instant Noodles,QuickEats,365
+P404,Dairy,Cheese Block,DairyBest,90
+P505,Cereals,Rice Bag,GrainHouse,365
